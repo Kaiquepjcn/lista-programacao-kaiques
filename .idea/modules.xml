@@ -2,6 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/AtividadedeSala03/AtividadedeSala03.iml" filepath="$PROJECT_DIR$/AtividadedeSala03/AtividadedeSala03.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AtividadeemSala/AtividadeemSala.iml" filepath="$PROJECT_DIR$/AtividadeemSala/AtividadeemSala.iml" />
       <module fileurl="file://$PROJECT_DIR$/Atividadesjava/Atividadesjava.iml" filepath="$PROJECT_DIR$/Atividadesjava/Atividadesjava.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/lista-programacao-kaiques.iml" filepath="$PROJECT_DIR$/.idea/lista-programacao-kaiques.iml" />
     </modules>
